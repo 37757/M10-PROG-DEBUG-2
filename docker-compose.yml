@@ -3,6 +3,11 @@ services:
   # PHP FPM Service
   php:
     image: wodby/php:5
+    environment:
+      DB_HOST: mariadb
+      DB_DATABASE: '${DB_NAME}'
+      DB_USERNAME: '${DB_USERNAME}'
+      DB_PASSWORD: '${DB_PASSWORD}'
     volumes:
       - './:/var/www/html'
 

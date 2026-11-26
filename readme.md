@@ -38,11 +38,11 @@ Wil je deze container in de achtergrond draaien voer dan het volgende commando u
 ```docker-compose up -d```
 
 ### 5 Bestanden in public
-In de public folder kom je een index.php file tegen, die kun je als voorbeeld gebruiken om te kijken of alles werkt.
+De website start op de nieuwsoverzichtspagina in `public/nieuws.php`.
 
 ### 6 Test je website
 Ga nu naar de volgende url en geniet van je virtuele omgeving met PHP:
-[http://localhost:88](url)
+[http://localhost](url)
 
 ### 7 Database beheer
 In deze docker setup zit ook een phpmyadmin container. Daarmee kun je je database beheren, zie:

@@ -4,7 +4,7 @@
 <head>
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 	<title><?php echo $siteTitle; ?></title>
-	<link rel="stylesheet" href="<?php echo 'SITE_PATH'; ?>/main.css" type="text/css" media="screen" title="no title" charset="utf-8">
+	<link rel="stylesheet" href="<?php echo SITE_PATH; ?>main.css" type="text/css" media="screen" title="no title" charset="utf-8">
 </head>
 
 <body>
